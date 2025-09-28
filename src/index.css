@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-dark-bg text-dark-text-primary;
+  }
+}
+
+@layer components {
+  .gradient-card {
+    @apply relative overflow-hidden rounded-lg p-6 text-white;
+  }
+  
+  .gradient-orange {
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  }
+  
+  .gradient-purple {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .gradient-cyan {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  }
+  
+  .gradient-pink {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-colors duration-150;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-surface hover:bg-dark-surface/80 text-dark-text-primary border border-gray-700 px-6 py-3 rounded-md font-medium transition-colors duration-150;
+  }
+}
